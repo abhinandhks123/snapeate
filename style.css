@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+  max-width: 500px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 4px;
+  margin-bottom: 20px;
+}
+
+#imageUpload {
+  margin: 10px 0;
+}
+
+#preview img {
+  max-width: 100%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+#output {
+  margin-top: 20px;
+  text-align: left;
+  word-wrap: break-word;
+  font-size: 16px;
+  white-space: pre-wrap;
+}
+
+/* ✅ Mobile Specific Styling */
+@media screen and (max-width: 480px) {
+  .container {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    max-width: 500px;
+    width: 100%;                 /* Allows it to be responsive */
+    box-sizing: border-box;
+  }
+
+  h1 {
+    font-size: 40px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(255, 140, 0);
+  }
+  h2{
+    font-size: 14px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+
+  #output {
+    font-size: 12px;
+    margin-top: 20px;
+    font-size: 16px;
+    text-align: left;
+    background-color: #f9f9f9;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    box-sizing: border-box;
+  
+    /* 👇 These are the KEY lines */
+    white-space: normal;          /* Allow line breaks */
+    word-break: break-word;       /* Break long words to fit */
+    overflow-wrap: break-word;       
+  }
+  pre {
+    white-space: pre-wrap;        /* Allow wrapping of long text */
+    word-break: break-word;
+    overflow-wrap: break-word;
+    font-family: inherit;
+    font-size: inherit;
+    margin: 0;
+  }
+}
